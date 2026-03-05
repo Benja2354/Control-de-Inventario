@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Inventario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="notification-container" class="notification-container"></div>
+
+    <div class="form-card">
+        <h2>Registrar Nuevo Producto</h2>
+        <form id="product-form">
+            <div class="input-group">
+                <label>Código del Producto (Único)</label>
+                <input type="text" id="prod-code" required placeholder="Ej: P001">
+            </div>
+
+            <div class="input-group">
+                <label>Nombre del Producto</label>
+                <input type="text" id="prod-name" required placeholder="Ej: Laptop Gaming">
+            </div>
+
+            <div class="input-group">
+                <label>Categoría</label>
+                <select id="prod-category">
+                    <option value="Electronica">Electrónica</option>
+                    <option value="Hogar">Hogar</option>
+                    <option value="Oficina">Oficina</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Cantidad</label>
+                <input type="number" id="prod-qty" required placeholder="Min 1">
+            </div>
+
+            <div class="input-group">
+                <label>Costo Unitario ($)</label>
+                <input type="number" step="0.01" id="prod-cost" required placeholder="Min 0.01">
+            </div>
+
+            <button type="submit" id="btn-save">Agregar al Inventario</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
